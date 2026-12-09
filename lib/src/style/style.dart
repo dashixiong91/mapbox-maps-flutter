@@ -362,8 +362,11 @@ extension StyleColorInt on int {
   /// Convert the color from int format to a string with format "rgba(red, green, blue, alpha)".
   String toRGBA() {
     final color = Color(this);
-    // ignore: deprecated_member_use
-    return "rgba(${color.red}, ${color.green}, ${color.blue}, ${color.alpha})";
+    final red = (color.r * 255.0).round().clamp(0, 255);
+    final green = (color.g * 255.0).round().clamp(0, 255);
+    final blue = (color.b * 255.0).round().clamp(0, 255);
+    final alpha = (color.a * 255.0).round().clamp(0, 255);
+    return "rgba($red, $green, $blue, $alpha)";
   }
 }
 
