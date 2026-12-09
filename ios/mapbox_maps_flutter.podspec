@@ -13,7 +13,7 @@ Pod::Spec.new do |s|
   s.author           = { 'Mapbox' => 'mobile@mapbox.com' }
   s.source           = { :path => '.' }
 
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'mapbox_maps_flutter/Sources/mapbox_maps_flutter/**/*'
   s.dependency 'Flutter'
   s.platform = :ios, '12.0'
 
