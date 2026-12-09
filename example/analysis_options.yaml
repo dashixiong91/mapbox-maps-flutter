@@ -1,0 +1,5 @@
+analyzer:
+  exclude:
+    - integration_test/**
+    - test_driver/**
+    - lib/**

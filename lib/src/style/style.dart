@@ -362,6 +362,7 @@ extension StyleColorInt on int {
   /// Convert the color from int format to a string with format "rgba(red, green, blue, alpha)".
   String toRGBA() {
     final color = Color(this);
+    // ignore: deprecated_member_use
     return "rgba(${color.red}, ${color.green}, ${color.blue}, ${color.alpha})";
   }
 }
@@ -373,13 +374,13 @@ extension StyleColorList on List {
   int toRGBAInt() {
     switch ((firstOrNull, length)) {
       case ("rgb", 4):
-        return _decodeRGBColor().value;
+        return _decodeRGBColor().toARGB32();
       case ("rgba", 5):
-        return _decodeRGBAColor().value;
+        return _decodeRGBAColor().toARGB32();
       case ("hsl", 4):
-        return _decodeHSLColor().value;
+        return _decodeHSLColor().toARGB32();
       case ("hsla", 5):
-        return _decodeHSLAColor().value;
+        return _decodeHSLAColor().toARGB32();
       default:
         return 0;
     }

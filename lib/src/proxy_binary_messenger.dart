@@ -1,4 +1,5 @@
 import 'dart:ui' as ui;
+
 import 'package:flutter/services.dart';
 
 class ProxyBinaryMessenger implements BinaryMessenger {
@@ -17,6 +18,7 @@ class ProxyBinaryMessenger implements BinaryMessenger {
     ByteData? data,
     ui.PlatformMessageResponseCallback? callback,
   ) {
+    // ignore: deprecated_member_use
     return _binaryMessenger.handlePlatformMessage(
         "$channel$_suffix", data, callback);
   }

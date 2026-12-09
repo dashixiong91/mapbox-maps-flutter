@@ -715,6 +715,7 @@ class __HolderCodec extends StandardMessageCodec {
   }
 }
 
+// ignore: unused_element
 class _Holder {
   /// Constructor for [_Holder].  The [binaryMessenger] named argument is
   /// available for dependency injection.  If it is left null, the default
